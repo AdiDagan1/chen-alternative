@@ -452,7 +452,7 @@ a.contact-detail-val{text-decoration:none;display:block}
         <p class="contact-info-sub" data-i18n="contactInfoSub">אפשר לפנות אלינו בכל אחת מהדרכים הבאות. הצוות שלנו ילווה אתכם לאורך כל התהליך.</p>
         <div class="contact-detail"><div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><div><div class="contact-detail-label" data-i18n="phone">טלפון</div><a class="contact-detail-val" id="phoneVal" href="tel:+972549078811">054-9078811</a></div><button type="button" class="copy-btn" data-copy="phoneVal" data-i18n="copy">העתקה</button></div>
         <div class="contact-detail"><div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><div><div class="contact-detail-label" data-i18n="email">דוא״ל</div><div class="contact-detail-val" id="mailVal">alternative.ltd.il@gmail.com</div></div><button type="button" class="copy-btn" data-copy="mailVal" data-i18n="copy">העתקה</button></div>
-        <div class="contact-detail"><div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><div class="contact-detail-label" data-i18n="address">כתובת</div><div class="contact-detail-val txt" data-i18n="addressVal">קדימה, ישראל</div></div></div>
+        <div class="contact-detail"><div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><div class="contact-detail-label" data-i18n="address">כתובת</div><div class="contact-detail-val txt" data-i18n="addressVal">רחוב המעלית 6, קדימה</div></div></div>
         <div class="contact-detail"><div class="contact-detail-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><div class="contact-detail-label" data-i18n="hours">שעות פעילות</div><div class="contact-detail-val txt" data-i18n="hoursVal">א׳–ה׳ | 09:00–18:00</div></div></div>
       </div>
       <div class="contact-form-wrap">
@@ -469,20 +469,20 @@ a.contact-detail-val{text-decoration:none;display:block}
             <div class="form-group"><label for="fEmail" data-i18n="fEmail">דוא״ל</label><input id="fEmail" type="email" autocomplete="email" placeholder="name@company.co.il" dir="ltr"></div>
           </div>
           <div class="form-group"><label for="fMsg" data-i18n="fMsg">סכום הצ'ק / הודעה</label><textarea id="fMsg" data-i18n-ph="phMsg" placeholder="סכום, מועד פירעון, ממי התקבל הצ'ק..."></textarea></div>
-          <div class="hint wa-hint" data-i18n="waHint">לחיצה על הכפתור פותחת וואטסאפ עם הפרטים שמילאתם. שם שולחים את ההודעה, ואפשר לצרף גם צילום של הצ'ק.</div>
+          <div class="hint wa-hint" data-i18n="waHint">יש לכם צילום של הצ'ק? אפשר לשלוח אותו בוואטסאפ אחרי שליחת הטופס.</div>
           <div class="consent">
             <p data-i18n-html="consentText">הפרטים ישמשו רק כדי לחזור אליכם ולבדוק את הצ'ק. אין חובה חוקית למסור אותם, אבל בלעדיהם לא נוכל לטפל בפנייה. המידע יישמר אצל ע.נ חן אלטרנטיב בע״מ ולא יועבר לצד שלישי, למעט ספקי שירות שפועלים בשבילנו או כשהחוק מחייב. אפשר לבקש לעיין במידע, לתקן אותו או למחוק אותו. פרטים ב<button type="button" class="linkbtn" data-open="dlg-privacy">מדיניות הפרטיות</button>.</p>
             <label for="fConsent"><input type="checkbox" id="fConsent"><span data-i18n="consent1">קראתי את מדיניות הפרטיות ואני מסכים/ה שתחזרו אליי בנוגע לפנייה *</span></label>
             <label for="fMarketing"><input type="checkbox" id="fMarketing"><span data-i18n="consent2">אשמח לקבל עדכונים והצעות (לא חובה)</span></label>
           </div>
-          <button type="submit" class="btn-submit" data-i18n="submitBtn">המשך לשליחה בוואטסאפ</button>
+          <input type="checkbox" id="fTrap" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+          <button type="submit" class="btn-submit" data-i18n="submitBtn">שליחת הפנייה</button>
         </form>
         <div class="success-msg" id="successMsg" hidden tabindex="-1">
           <div class="ic"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
-          <h3 data-i18n="successTitle">נשאר רק ללחוץ על שליחה בוואטסאפ</h3>
-          <p data-i18n="successMsg">ההודעה מוכנה עם הפרטים שמילאתם. היא תגיע אלינו רק אחרי שתשלחו אותה בוואטסאפ.</p>
-          <p class="again"><a class="btn-primary" id="waAgain" href="https://wa.me/972549078811" target="_blank" rel="noopener" data-i18n="waOpen">פתיחת וואטסאפ</a></p>
-          <p class="demo"><span data-i18n="noWa">אין לכם וואטסאפ? התקשרו:</span> <a href="tel:+972549078811" dir="ltr">054-9078811</a></p>
+          <h3 data-i18n="successTitle">תודה, הפנייה נשלחה</h3>
+          <p data-i18n="successMsg">קיבלנו את הפרטים ונחזור אליכם תוך 24 שעות.</p>
+          <p class="again"><a class="btn-primary" id="waAgain" href="https://wa.me/972549078811" target="_blank" rel="noopener" data-i18n="waOpen">שליחת צילום צ'ק בוואטסאפ (לא חובה)</a></p>
         </div>
       </div>
     </div>
@@ -559,7 +559,7 @@ a.contact-detail-val{text-decoration:none;display:block}
     <h3>8. דין וסמכות שיפוט</h3>
     <p>על התקנון חלים דיני מדינת ישראל. סמכות השיפוט נתונה לבתי המשפט המוסמכים במחוז המרכז.</p>
     <h3>9. יצירת קשר</h3>
-    <p>ע.נ חן אלטרנטיב בע״מ, ח.פ. 515287639, רישיון למתן אשראי מס׳ 54369, קדימה. טלפון 054-9078811, דוא״ל alternative.ltd.il@gmail.com.</p>
+    <p>ע.נ חן אלטרנטיב בע״מ, ח.פ. 515287639, רישיון למתן אשראי מס׳ 54369, רחוב המעלית 6, קדימה. טלפון 054-9078811, דוא״ל alternative.ltd.il@gmail.com.</p>
   </div>
 </dialog>
 
@@ -575,7 +575,7 @@ a.contact-detail-val{text-decoration:none;display:block}
     <ul>
       <li>פרטים מזהים: שם מלא, שם העסק, טלפון ודוא״ל.</li>
       <li>פרטים על הצ'קים לניכיון שמסרתם, ותמונות צ'קים ששלחתם לנו.</li>
-      <li>מידע טכני בסיסי שנדרש להפעלת האתר, והעדפות שבחרתם (כמו שפה והגדרות נגישות).</li>
+      <li>מידע טכני בסיסי שנדרש להפעלת האתר ולשליחת הטופס, והעדפות שבחרתם (כמו שפה והגדרות נגישות).</li>
     </ul>
     <h3>3. מסירת המידע</h3>
     <p>אין חובה חוקית למסור את הפרטים. עם זאת, בלעדיהם לא נוכל לחזור אליכם ולתת הצעה.</p>
@@ -587,7 +587,8 @@ a.contact-detail-val{text-decoration:none;display:block}
       <li>שליחת עדכונים ודברי פרסומת, רק אם הסכמתם לכך במפורש. אפשר לבטל בכל עת.</li>
     </ul>
     <h3>5. העברה לצד שלישי</h3>
-    <p>החברה אינה מוכרת, משכירה או משתפת מידע אישי, למעט עם רשויות כשהחוק מחייב, ועם ספקי שירות טכני שפועלים מטעמנו ומחויבים לסודיות.</p>
+    <p>החברה אינה מוכרת, משכירה או משתפת מידע אישי, למעט עם רשויות כשהחוק מחייב, ועם ספקי שירות טכני שפועלים מטעמנו.</p>
+    <p>הטופס באתר נשלח אלינו לדוא״ל דרך שירות חיצוני בשם Web3Forms. השירות מקבל את הפרטים שמילאתם ופרטים טכניים כמו כתובת IP, סוג הדפדפן ומועד השליחה. הוא שומר אותם לתקופה מוגבלת בשרתים שעשויים להיות מחוץ לישראל. אם אתם מעדיפים, אפשר לפנות אלינו בטלפון במקום בטופס. פנייה בוואטסאפ כפופה גם למדיניות הפרטיות של WhatsApp.</p>
     <h3>6. אבטחת מידע</h3>
     <p>המידע נשמר במאגר של החברה ומוגן באמצעי אבטחה טכניים וארגוניים, לפי תקנות הגנת הפרטיות (אבטחת מידע).</p>
     <h3>7. שמירת מידע</h3>
@@ -682,17 +683,18 @@ a.contact-detail-val{text-decoration:none;display:block}
 
 <script>
 /* ===== הגדרות: כאן משנים, ורק כאן =====
+   FORM_KEY  המפתח מ-web3forms.com, ששולח את הטופס למייל של העסק
    GOOGLE_TAG  מזהה התג מחשבון Google Ads, בצורה AW-123456789
    CONV_WHATSAPP / CONV_FORM / CONV_CALL  תווית ההמרה, בצורה AW-123456789/AbCdEf
    כל עוד השדות ריקים, שום כלי מדידה לא פועל. */
 const SETTINGS = {
+  FORM_KEY: '767df447-8046-45cb-8c4d-5a1c9a930edc',
   WHATSAPP: '972549078811',
   GOOGLE_TAG: '',
   CONV_WHATSAPP: '',
   CONV_FORM: '',
   CONV_CALL: ''
 };
-const PAGE_SOURCE = 'עמוד הבית';
 (function(){
 const T = {
  he:{},
@@ -740,16 +742,16 @@ const T = {
   q5:'Which documents are needed?', a5:'ID or certificate of incorporation, a bank account confirmation and the original cheque. Repeat deals are even quicker.',
   contactLabel:'We would love to hear from you', contactTitle:'Contact us', contactSub:'Fill in the form or snap the cheque, and we will get back to you with an offer.',
   contactInfoTitle:'Contact details', contactInfoSub:'Reach us any of these ways. Our team will guide you through the whole process.',
-  phone:'Phone', email:'Email', address:'Address', addressVal:'Kadima, Israel', hours:'Opening hours', hoursVal:'Sun–Thu | 09:00–18:00', copy:'Copy', copied:'Copied',
+  phone:'Phone', email:'Email', address:'Address', addressVal:'6 HaMa\'alit St., Kadima, Israel', hours:'Opening hours', hoursVal:'Sun–Thu | 09:00–18:00', copy:'Copy', copied:'Copied',
   formTitle:'Send us your details', formSub:'We will reply within 24 hours with a tailored offer',
   fName:'Full name *', phName:'John Smith', fCompany:'Business name', phCompany:'Company Ltd.', fPhone:'Phone *', fEmail:'Email',
   fMsg:'Cheque amount / message', phMsg:'Amount, due date, who issued the cheque...',
   fPhoto:'Cheque photo (optional)', uploadTitle:'Take or upload a cheque photo', uploadSub:'Click to choose a file or use the camera', uploadDone:'✓ Photo attached', uploadNote:'JPG or PNG, up to 10MB',
   consentText:'Your details are used only to get back to you and review the cheque. You are not legally required to provide them, but without them we cannot handle your request. The data is kept by E.N. Chen Alternative Ltd. and not passed to third parties, except service providers working for us or where the law requires. You may ask to view, correct or delete it. See the <button type="button" class="linkbtn" data-open="dlg-privacy">privacy policy</button>.',
   consent1:'I have read the privacy policy and agree to be contacted about my request *', consent2:'I would like to receive updates and offers (optional)',
-  submitBtn:'Continue to WhatsApp',
-  errRequired:'Please fill in your name and phone.', errConsent:'Please confirm you have read the privacy policy.', errBoth:'Please fill in your name and phone and confirm the privacy policy.', errFile:'The file is too large. Please choose an image up to 10MB.',
-  successTitle:'One more step: press send in WhatsApp', successMsg:'Your message is ready with the details you filled in. It reaches us only after you send it in WhatsApp.', waHint:'The button opens WhatsApp with your details filled in. Send the message there. You can also attach a photo of the cheque.', waOpen:'Open WhatsApp', noWa:'No WhatsApp? Call:',
+  submitBtn:'Send request',
+  sending:'Sending...', errSend:'The request was not sent. Please try again, or call ⁦054‑9078811⁩.', errRequired:'Please fill in your name and phone.', errConsent:'Please confirm you have read the privacy policy.', errBoth:'Please fill in your name and phone and confirm the privacy policy.', errFile:'The file is too large. Please choose an image up to 10MB.',
+  successTitle:'Thank you, your request was sent', successMsg:'We received your details and will reply within 24 hours.', waHint:'Have a photo of the cheque? You can send it on WhatsApp after submitting the form.', waOpen:'Send a cheque photo on WhatsApp (optional)',
   companyName:'E.N. Chen Alternative Ltd.', footerBrand:'Cheque discounting and non-bank business financing. Over a decade of reliability, professionalism and transparency.',
   footerNav:'Navigation', footerServices:'Services', footerLegal:'Legal', srv1:'Cheque discounting', srv2:'Business finance', srv3:'FAQ',
   ttlTerms:'Terms of use', ttlPrivacy:'Privacy policy', ttlCookies:'Cookie policy', ttlAccess:'Accessibility statement',
@@ -804,16 +806,16 @@ const T = {
   q5:'ما المستندات المطلوبة؟', a5:'بطاقة هوية أو شهادة تسجيل شركة، تأكيد إدارة حساب والشيك الأصلي. في الصفقات المتكررة تكون العملية أقصر.',
   contactLabel:'يسعدنا سماعك', contactTitle:'اتصل بنا', contactSub:'املأ النموذج أو صوّر الشيك، وسنعود إليك بعرض ملائم.',
   contactInfoTitle:'بيانات التواصل', contactInfoSub:'يمكنك التواصل معنا بأي من الطرق التالية. فريقنا سيرافقك طوال العملية.',
-  phone:'هاتف', email:'بريد إلكتروني', address:'العنوان', addressVal:'كديما، إسرائيل', hours:'ساعات العمل', hoursVal:'الأحد–الخميس | 09:00–18:00', copy:'نسخ', copied:'تم النسخ',
+  phone:'هاتف', email:'بريد إلكتروني', address:'العنوان', addressVal:'شارع همعليت 6، كديما، إسرائيل', hours:'ساعات العمل', hoursVal:'الأحد–الخميس | 09:00–18:00', copy:'نسخ', copied:'تم النسخ',
   formTitle:'أرسل لنا التفاصيل', formSub:'سنعود إليك خلال 24 ساعة بعرض ملائم',
   fName:'الاسم الكامل *', phName:'محمد أحمد', fCompany:'اسم العمل', phCompany:'شركة م.ض', fPhone:'هاتف *', fEmail:'بريد إلكتروني',
   fMsg:'مبلغ الشيك / رسالة', phMsg:'المبلغ، موعد الاستحقاق، ممن استُلم الشيك...',
   fPhoto:'صورة الشيك (اختياري)', uploadTitle:'صوّر أو ارفع صورة الشيك', uploadSub:'انقر لاختيار ملف أو للتصوير بالكاميرا', uploadDone:'✓ تم إرفاق الصورة', uploadNote:'JPG أو PNG، حتى 10MB',
   consentText:'تُستخدم التفاصيل فقط للعودة إليك وفحص الشيك. لا يوجد إلزام قانوني بتقديمها، لكن بدونها لا يمكننا معالجة الطلب. تُحفظ المعلومات لدى ع.ن حين ألترناتيف م.ض ولا تُنقل لطرف ثالث، إلا لمزودي خدمات يعملون لصالحنا أو عندما يلزم القانون. يمكنك طلب الاطلاع عليها أو تصحيحها أو حذفها. التفاصيل في <button type="button" class="linkbtn" data-open="dlg-privacy">سياسة الخصوصية</button>.',
   consent1:'قرأت سياسة الخصوصية وأوافق على التواصل معي بخصوص الطلب *', consent2:'أرغب بتلقي تحديثات وعروض (اختياري)',
-  submitBtn:'المتابعة إلى واتساب',
-  errRequired:'يرجى تعبئة الاسم والهاتف.', errConsent:'يرجى تأكيد قراءة سياسة الخصوصية.', errBoth:'يرجى تعبئة الاسم والهاتف وتأكيد سياسة الخصوصية.', errFile:'الملف كبير جداً. يرجى اختيار صورة حتى 10MB.',
-  successTitle:'بقيت خطوة واحدة: اضغط إرسال في واتساب', successMsg:'الرسالة جاهزة مع التفاصيل التي أدخلتها. تصل إلينا فقط بعد إرسالها في واتساب.', waHint:'يفتح الزر واتساب مع التفاصيل التي أدخلتها. أرسل الرسالة من هناك، ويمكنك أيضاً إرفاق صورة للشيك.', waOpen:'فتح واتساب', noWa:'لا يوجد لديك واتساب؟ اتصل:',
+  submitBtn:'إرسال الطلب',
+  sending:'جارٍ الإرسال...', errSend:'لم يتم إرسال الطلب. حاول مرة أخرى أو اتصل على ⁦054‑9078811⁩.', errRequired:'يرجى تعبئة الاسم والهاتف.', errConsent:'يرجى تأكيد قراءة سياسة الخصوصية.', errBoth:'يرجى تعبئة الاسم والهاتف وتأكيد سياسة الخصوصية.', errFile:'الملف كبير جداً. يرجى اختيار صورة حتى 10MB.',
+  successTitle:'شكراً، تم إرسال طلبك', successMsg:'استلمنا التفاصيل وسنعود إليك خلال 24 ساعة.', waHint:'لديك صورة للشيك؟ يمكنك إرسالها عبر واتساب بعد إرسال النموذج.', waOpen:'إرسال صورة الشيك عبر واتساب (اختياري)',
   companyName:'ع.ن حين ألترناتيف م.ض', footerBrand:'خصم الشيكات والتمويل غير المصرفي للأعمال. أكثر من عقد من الموثوقية والمهنية والشفافية.',
   footerNav:'التنقل', footerServices:'الخدمات', footerLegal:'معلومات قانونية', srv1:'خصم الشيكات', srv2:'تمويل الأعمال', srv3:'أسئلة شائعة',
   ttlTerms:'شروط الاستخدام', ttlPrivacy:'سياسة الخصوصية', ttlCookies:'سياسة ملفات تعريف الارتباط', ttlAccess:'بيان إمكانية الوصول',
@@ -825,7 +827,7 @@ const T = {
   a11yTitle:'إمكانية الوصول', aBigger:'تكبير النص +', aSmaller:'تصغير النص −', aContrast:'تباين عالٍ', aLinks:'إبراز الروابط', aFont:'خط مقروء', aMotion:'إيقاف الحركة', aReset:'إعادة الضبط'
  }
 };
-T.he = {errRequired:'כדי שנחזור אליכם צריך למלא שם וטלפון.', errConsent:'כדי לשלוח, סמנו שקראתם את מדיניות הפרטיות.', errBoth:'צריך למלא שם וטלפון ולאשר את מדיניות הפרטיות.', errFile:'הקובץ גדול מדי. בחרו תמונה עד 10MB.', copy:'העתקה', copied:'הועתק'};
+T.he = {sending:'שולח...', errSend:'הפנייה לא נשלחה. נסו שוב, או התקשרו ⁦054‑9078811⁩.', errRequired:'כדי שנחזור אליכם צריך למלא שם וטלפון.', errConsent:'כדי לשלוח, סמנו שקראתם את מדיניות הפרטיות.', errBoth:'צריך למלא שם וטלפון ולאשר את מדיניות הפרטיות.', errFile:'הקובץ גדול מדי. בחרו תמונה עד 10MB.', copy:'העתקה', copied:'הועתק'};
 
 const store = {
   get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
@@ -898,7 +900,7 @@ function startTag(){
 }
 function track(name, conv){
   if (!tagOn) return;
-  window.gtag('event', name, {page_source: PAGE_SOURCE});
+  window.gtag('event', name);
   if (conv) window.gtag('event', 'conversion', {send_to: conv});
 }
 document.addEventListener('click', e => {
@@ -936,7 +938,7 @@ const errBox = document.getElementById('formError');
 
 // form
 const form = document.getElementById('contactForm');
-form.addEventListener('submit', e => {
+form.addEventListener('submit', async e => {
   e.preventDefault();
   const name = document.getElementById('fName'), phone = document.getElementById('fPhone'), consent = document.getElementById('fConsent');
   const missing = !name.value.trim() || !phone.value.trim();
@@ -949,19 +951,33 @@ form.addEventListener('submit', e => {
   }
   errBox.hidden = true;
   const val = id => document.getElementById(id).value.trim();
-  const lines = ['שלום, אשמח להצעה לניכיון צ\'ק.', 'שם: ' + val('fName')];
-  if (val('fCompany')) lines.push('עסק: ' + val('fCompany'));
-  lines.push('טלפון: ' + val('fPhone'));
-  if (val('fEmail')) lines.push('דוא״ל: ' + val('fEmail'));
-  if (val('fMsg')) lines.push('פרטים: ' + val('fMsg'));
-  lines.push('מאשר/ת קבלת עדכונים: ' + (document.getElementById('fMarketing').checked ? 'כן' : 'לא'));
-  lines.push('נשלח מ: ' + PAGE_SOURCE);
-  const url = 'https://wa.me/' + SETTINGS.WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n'));
-  document.getElementById('waAgain').href = url;
+  const btn = form.querySelector('.btn-submit');
+  if (btn.disabled) return;
+  const data = {
+    access_key: SETTINGS.FORM_KEY,
+    subject: 'פנייה חדשה מהאתר: ' + val('fName'),
+    from_name: 'אתר חן אלטרנטיב',
+    'שם': val('fName'), 'שם העסק': val('fCompany') || '-', 'טלפון': val('fPhone'),
+    'דוא״ל': val('fEmail') || '-', 'סכום / הודעה': val('fMsg') || '-',
+    'מאשר/ת קבלת עדכונים': document.getElementById('fMarketing').checked ? 'כן' : 'לא',
+    botcheck: document.getElementById('fTrap').checked
+  };
+  if (val('fEmail')) data.replyto = val('fEmail');
+  btn.disabled = true; btn.textContent = t('sending');
+  let sent = false;
+  try {
+    if (!SETTINGS.FORM_KEY) throw new Error('FORM_KEY is empty');
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 20000);
+    const res = await fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json', Accept:'application/json'}, body: JSON.stringify(data), signal: ctl.signal});
+    clearTimeout(timer);
+    sent = res.ok && (await res.json()).success !== false;
+  } catch(err){ console.error(err); }
+  btn.disabled = false; btn.textContent = t('submitBtn');
+  if (!sent){ errBox.hidden = false; errBox.textContent = t('errSend'); errBox.scrollIntoView({block:'center'}); return; }
+  document.getElementById('waAgain').href = 'https://wa.me/' + SETTINGS.WHATSAPP + '?text=' + encodeURIComponent('שלום, שלחתי עכשיו פנייה באתר. שם: ' + val('fName') + '. מצורף צילום הצ\'ק.');
   form.hidden = true;
   const s = document.getElementById('successMsg'); s.hidden = false; s.focus();
-  track('form_to_whatsapp', SETTINGS.CONV_FORM);
-  window.open(url, '_blank', 'noopener');
+  track('form_sent', SETTINGS.CONV_FORM);
 });
 })();
 </script>
